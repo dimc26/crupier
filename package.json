@@ -1,0 +1,38 @@
+{
+  "name": "crupier",
+  "version": "0.1.0-alpha.1",
+  "description": "One window for all your Claude Code conversations: it deals each message to the right chat and shows what needs you.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dimc26/crupier.git"
+  },
+  "bin": {
+    "crupier": "server.js"
+  },
+  "files": [
+    "files.js",
+    "graph.js",
+    "server.js",
+    "lib.js",
+    "usage.js",
+    "panels.js",
+    "terminals.js",
+    "public"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "0.11.0",
+    "@xterm/xterm": "6.0.0",
+    "dockview-core": "8.11.1"
+  },
+  "optionalDependencies": {
+    "node-pty": "1.1.0"
+  }
+}
